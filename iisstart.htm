@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Restaurant-Cafe Ephraim's in Berlin offers elegant dining by the Spree with refined plates, house pastries, and a multilingual guest experience.">
+  <title>Restaurant-Cafe Ephraim's | Berlin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Restaurant-Cafe Ephraim's">
+        <span class="brand-mark">E</span>
+        <span class="brand-copy">
+          <strong>Restaurant-Cafe Ephraim's</strong>
+          <small data-i18n="brandTagline">Berlin riverside dining</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#menu" data-i18n="navMenu">Menu</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="language-picker" for="language-select">
+          <span class="sr-only">Select language</span>
+          <select id="language-select" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="de">DE</option>
+            <option value="fr">FR</option>
+            <option value="es">ES</option>
+            <option value="ru">RU</option>
+          </select>
+        </label>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span class="theme-toggle__sun" data-i18n="themeLight">Light</span>
+          <span class="theme-toggle__moon" data-i18n="themeDark">Dark</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="heroEyebrow">Premium dining on the Spree</p>
+          <h1 data-i18n="heroTitle">A Berlin classic, reimagined with candlelight, craft, and river views.</h1>
+          <p class="hero-text" data-i18n="heroText">Set beside the water at Spreeufer 1, Restaurant-Cafe Ephraim's serves refined European plates, elegant pastries, and an all-day atmosphere designed for long lunches and memorable evenings.</p>
+          <div class="hero-actions">
+            <a class="button button--solid" href="#reservation" data-i18n="heroPrimary">Reserve a table</a>
+            <a class="button button--ghost" href="#menu" data-i18n="heroSecondary">Explore the menu</a>
+          </div>
+          <ul class="hero-meta">
+            <li>
+              <span data-i18n="metaHoursLabel">Hours</span>
+              <strong data-i18n="hoursValue">Daily 12:00 - 23:00</strong>
+            </li>
+            <li>
+              <span data-i18n="metaPhoneLabel">Phone</span>
+              <strong>+49 30 24725947</strong>
+            </li>
+            <li>
+              <span data-i18n="metaAddressLabel">Address</span>
+              <strong data-i18n="addressValue">Spreeufer 1, 10178 Berlin, Germany</strong>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card hero-card--large">
+            <div class="hero-card__image hero-card__image--one"></div>
+            <div class="hero-card__content">
+              <p class="eyebrow" data-i18n="heroCardOneEyebrow">Chef's table</p>
+              <h2 data-i18n="heroCardOneTitle">Seasonal tasting plates with Berlin character</h2>
+            </div>
+          </div>
+          <div class="hero-card hero-card--small">
+            <div class="hero-card__image hero-card__image--two"></div>
+            <div class="hero-card__content">
+              <p class="eyebrow" data-i18n="heroCardTwoEyebrow">Afternoon salon</p>
+              <h2 data-i18n="heroCardTwoTitle">House pastries, coffee, and golden-hour views</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section story">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="storyEyebrow">The experience</p>
+          <h2 data-i18n="storyTitle">Elegant hospitality in the heart of Berlin.</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-panel reveal">
+            <p data-i18n="storyBodyOne">Restaurant-Cafe Ephraim's balances grand dining-room energy with the warmth of a neighborhood salon. Expect polished service, artful plating, and a terrace that opens directly onto the river.</p>
+          </article>
+          <article class="story-panel reveal">
+            <p data-i18n="storyBodyTwo">From champagne aperitifs to late-evening desserts, every detail is composed to feel unhurried and celebratory. The menu moves between seafood, house-made pasta, grilled mains, and signature sweets.</p>
+          </article>
+          <article class="story-panel reveal story-panel--accent">
+            <h3 data-i18n="storyPanelTitle">Why guests return</h3>
+            <ul class="feature-list">
+              <li data-i18n="featureOne">Riverside location near central Berlin landmarks</li>
+              <li data-i18n="featureTwo">Fine dining atmosphere without formality fatigue</li>
+              <li data-i18n="featureThree">Dessert and coffee service worth its own visit</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="menuEyebrow">Curated menu</p>
+          <h2 data-i18n="menuTitle">Signature dishes, seasonal ingredients, and refined comfort.</h2>
+        </div>
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab is-active" type="button" data-category="starters" data-i18n="tabStarters">Starters</button>
+          <button class="menu-tab" type="button" data-category="mains" data-i18n="tabMains">Mains</button>
+          <button class="menu-tab" type="button" data-category="desserts" data-i18n="tabDesserts">Desserts</button>
+          <button class="menu-tab" type="button" data-category="drinks" data-i18n="tabDrinks">Drinks</button>
+        </div>
+        <div id="menu-items" class="menu-items reveal" aria-live="polite"></div>
+      </section>
+
+      <section id="gallery" class="section gallery">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="galleryEyebrow">Gallery</p>
+          <h2 data-i18n="galleryTitle">Moments designed for slow dinners and long conversations.</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal">
+            <div class="gallery-card__image gallery-card__image--one"></div>
+            <figcaption data-i18n="galleryOne">Candlelit dining room with velvet textures</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <div class="gallery-card__image gallery-card__image--two"></div>
+            <figcaption data-i18n="galleryTwo">Signature plates finished with seasonal herbs</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <div class="gallery-card__image gallery-card__image--three"></div>
+            <figcaption data-i18n="galleryThree">Terrace seating framed by the river promenade</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="reservation" class="section reservation">
+        <div class="reservation-card reveal">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="reservationEyebrow">Reservation</p>
+            <h2 data-i18n="reservationTitle">Plan your table with a polished booking experience.</h2>
+          </div>
+          <form class="reservation-form" action="#" method="post">
+            <label>
+              <span data-i18n="formName">Full name</span>
+              <input type="text" name="name" placeholder="Alex Morgan" data-i18n-placeholder="placeholderName">
+            </label>
+            <label>
+              <span data-i18n="formEmail">Email</span>
+              <input type="email" name="email" placeholder="alex@example.com" data-i18n-placeholder="placeholderEmail">
+            </label>
+            <label>
+              <span data-i18n="formDate">Date</span>
+              <input type="date" name="date">
+            </label>
+            <label>
+              <span data-i18n="formGuests">Guests</span>
+              <select name="guests">
+                <option>2</option>
+                <option>4</option>
+                <option>6</option>
+                <option>8</option>
+              </select>
+            </label>
+            <label class="reservation-form__wide">
+              <span data-i18n="formMessage">Special notes</span>
+              <textarea name="message" rows="4" placeholder="Window seating, celebration, dietary preferences..." data-i18n-placeholder="placeholderMessage"></textarea>
+            </label>
+            <button class="button button--solid" type="submit" data-i18n="formSubmit">Request reservation</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="reviews" class="section reviews">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="reviewsEyebrow">Guest reviews</p>
+          <h2 data-i18n="reviewsTitle">What people remember after the last course.</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <p data-i18n="reviewOne">"A beautiful room, thoughtful service, and one of the most memorable riverfront dinners we had in Berlin."</p>
+            <strong>Leonie K.</strong>
+          </article>
+          <article class="review-card reveal">
+            <p data-i18n="reviewTwo">"The pastry selection and coffee service were exceptional. It feels ceremonial in the best way."</p>
+            <strong>Marco R.</strong>
+          </article>
+          <article class="review-card reveal">
+            <p data-i18n="reviewThree">"Elegant without being stiff. The terrace at sunset is reason enough to come back."</p>
+            <strong>Sofia T.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="contact-grid">
+          <div class="contact-panel reveal">
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="contactEyebrow">Visit us</p>
+              <h2 data-i18n="contactTitle">Find Restaurant-Cafe Ephraim's in central Berlin.</h2>
+            </div>
+            <ul class="contact-list">
+              <li>
+                <span data-i18n="contactAddressLabel">Address</span>
+                <strong data-i18n="addressValue">Spreeufer 1, 10178 Berlin, Germany</strong>
+              </li>
+              <li>
+                <span data-i18n="contactPhoneLabel">Phone</span>
+                <strong>(030) 247 25 947</strong>
+              </li>
+              <li>
+                <span data-i18n="contactEmailLabel">Email</span>
+                <strong>ephraims@ephraims.de</strong>
+              </li>
+              <li>
+                <span data-i18n="contactHoursLabel">Hours</span>
+                <strong data-i18n="hoursValue">Daily 12:00 - 23:00</strong>
+              </li>
+            </ul>
+          </div>
+          <div class="map-wrap reveal">
+            <iframe
+              title="Map to Restaurant-Cafe Ephraim's"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Restaurant-Cafe%20Ephraim%27s%2C%20Spreeufer%201%2C%2010178%20Berlin%2C%20Germany&z=15&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footerText">Restaurant-Cafe Ephraim's, Spreeufer 1, 10178 Berlin, Germany</p>
+      <a href="mailto:ephraims@ephraims.de">ephraims@ephraims.de</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
